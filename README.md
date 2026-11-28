@@ -7,7 +7,7 @@ I’m a passionate software developer from **India 🇮🇳**, interested in bui
 I enjoy turning ideas into real-world products, exploring new technologies, and solving complex problems through clean and efficient code.
 
 - 🔭 Currently working on full-stack applications and SaaS products.
-- 🌱 Exploring Microservices, System Design, Cloud & DevOps.
+- 🌱 Exploring Microservices, System Design, Artificial Intelligence, Cloud & DevOps.
 - 💡 Interested in Web Development, Mobile Applications & Real-Time Systems.
 - 🎯 Focused on building practical, scalable software.
 - 🤝 Open to collaboration and exciting opportunities.

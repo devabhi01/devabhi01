@@ -17,11 +17,7 @@ I enjoy turning ideas into real-world products, exploring new technologies, and 
 ## 🛠️ Tech Stack & Tools
 
 ### Languages
-
-
-
-
-\
+C++, Java, ReactJs
 
 
 ### Frontend Development

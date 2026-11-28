@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/abhishek-github-banner.gif" alt="Abhishek — Full-Stack Developer" width="100%" />
+  <img src="assets/abhishek-github-banner-animated.gif" alt="Abhishek — Full-Stack Developer" width="100%" />
 </div>
 
 <h1 align="center">Hi, I'm Abhishek</h1>
